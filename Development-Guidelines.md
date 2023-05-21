@@ -2,10 +2,13 @@ This page contains a set of guidelines and conventions for the entire developmen
 
 Contents
 
-- [Development Process]()
-- [Conventions]()
-- [Understanding our Github]()
-- [For Reon]()
+- [Development Process](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/wiki/Development-Guidelines#development-process)
+  - [Meetings](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/wiki/Development-Guidelines#meetings)
+  - [Git/Github Work Process](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/wiki/Development-Guidelines#gitgithub-work-process)
+  - [What to do when you fucked up the work process?]()
+- [Conventions](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/wiki/Development-Guidelines#conventions)
+- [Understanding our Github](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/wiki/Development-Guidelines#understanding-our-github)
+- [For Reon](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/wiki/Development-Guidelines#for-reon)
 
 ## Development Process
 
@@ -23,7 +26,7 @@ In each meeting, we shall first clear up any questions or misunderstandings, the
 4. `git rebase main` (your feature is to be built on top of accepted changes to the remote main branch)
 5. Write code on your work branch. When you are done with a feature, do a `./one.sh`. This command runs a BASH script to add and commit all changes on your local personal work branch. Remember to write a decent commit message so that other people can understand what you did. DO NOT GIVE ME GIANT 1000 LINES COMMITS (they are almost impossible to debug). You should commit for every small feature completed (like a button).
 6. `git push origin [your work branch]` (push you changes onto Github)
-7. Get on Github and make a Pull Request. You can use the default title, but please write below the title what you have done, and what needs to be done, as well as any other note. Again, it should be to the point that other people know *what you have done*, and *what you are going to do* or *what other people have to do*.
+7. Get on Github and make a Pull Request. You can use the default title, but please write below the title what you have done, and what needs to be done, as well as any other note. Again, it should be to the point that other people know ***what you have done***, and ***what you are going to do*** or ***what other people have to do***.
 8. Notify the person responsible for reviewing your code (Casper). You may wait for your PR to be approved and merged, or work on a new feature.
 9. If your PR is not accepted, Casper will text you and you have to prioritize fixing the thing(s) he noted.
 
