@@ -1,1 +1,38 @@
-will be filled later
+This page contains a set of guidelines and conventions for the entire development process. They are subject to changes in the future (and this page will be updated accordingly).
+
+Contents
+
+- [Development Process]()
+- [Conventions]()
+- [Understanding our Github]()
+- [For Reon]()
+
+## Development Process
+
+### Meetings
+
+Up until the 17th, June, 2023, meetings with Reon would be at 10 PM every Sunday, Edmonton time.
+
+In each meeting, we shall first clear up any questions or misunderstandings, then get into what needs to be done/learned during the week. We will then assign issues and create new issues.
+
+### Git/Github Work Process
+
+1. Take a look at your assigned issues on the Projects page.
+2. Locally, `git pull` the main branch (this should be done as a routine at the start of every day!!!)
+3. `git checkout [your work branch]` (you must not develop directly on the main branch!)
+4. `git rebase main` (your feature is to be built on top of accepted changes to the remote main branch)
+5. Write code on your work branch. When you are done with a feature, do a `./one.sh`. This command runs a BASH script to add and commit all changes on your local personal work branch. Remember to write a decent commit message so that other people can understand what you did. DO NOT GIVE ME GIANT 1000 LINES COMMITS (they are almost impossible to debug). You should commit for every small feature completed (like a button).
+6. `git push origin [your work branch]` (push you changes onto Github)
+7. Get on Github and make a Pull Request. You can use the default title, but please write below the title what you have done, and what needs to be done, as well as any other note. Again, it should be to the point that other people know *what you have done*, and *what you are going to do* or *what other people have to do*.
+8. Notify the person responsible for reviewing your code (Casper). You may wait for your PR to be approved and merged, or work on a new feature.
+9. If your PR is not accepted, Casper will text you and you have to prioritize fixing the thing(s) he noted.
+
+Casper will clean out the issue on Github if your PR is accepted, so you normally don't touch issues. You just have to view them.
+
+### What to do when you fucked up the work process?
+
+## Conventions
+
+## Understanding our Github
+
+## For Reon
