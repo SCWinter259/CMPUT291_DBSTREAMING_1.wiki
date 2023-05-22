@@ -39,3 +39,9 @@ Casper will clean out the issue on Github if your PR is accepted, so you normall
 ## Understanding our Github
 
 ## For Reon
+
+1. Learn how to use Git and Github. The basic syntax we need is [here](https://github.com/SCWinter259/Essentials_Github_andBeyond/blob/main/Git_Github_procedure.md). Before learning the syntax, make sure you know how Git actually works (we might go through this in a meeting).
+2. Learn how to write Markdown. It's good to know, I think, but we can take time with this one.
+3. Learn Python type notation. You have seen part of it in CMPUT 174.
+4. Learn the MVC pattern. We will go through this in a meeting.
+5. Learn how to use Streamlit. I have never used this one, so we are both learning lol.
