@@ -14,7 +14,7 @@ Contents
 
 ### Meetings
 
-Up until the 17th, June, 2023, meetings with Reon would be at 10 PM every Sunday, Edmonton time.
+Meetings with Reon would be at 9 PM every Wednesday, Edmonton time.
 
 In each meeting, we shall first clear up any questions or misunderstandings, then get into what needs to be done/learned during the week. We will then assign issues and create new issues.
 
@@ -34,6 +34,18 @@ Casper will clean out the issue on Github if your PR is accepted, so you normall
 
 ### What to do when you fucked up the work process?
 
+Common fuckups are the following (to be added if I feel needed):
+1. You forgot to pull the remote main branch down to the local main branch before you do any work.
+2. You forgot to checkout to your branch and write directly on local main branch.
+3. You did both 1 and 2.
+
+Anyways, since remote `main` is a protected branch, all merges into this branch has to be approved. Therefore, this branch ***ALWAYS*** contain correct code. 
+- First, copy the code you wrote to somewhere else (may it be a text file, Google doc, MS Word, or a sheet of paper, whatever that is not in the same folder as the project). 
+- Second, checkout to main branch (`git checkout main`), and `git reset --hard HEAD` then `git pull`. After these commands, your local `main` should be the same as the remote `main`. All the code you wrote should be gone, because everything has been overwritten. (Ask Casper if anything unexpected happened).
+- Third, do the right thing now. Checkout to your branch, copy the code from outside in (from step 1). We have now returned to normal flow.
+
+Note: In the rare case that you have messed up so badly (I doubt that it can ever happen), just copy the stuff you wrote to a file in a different folder, delete the project folder, then clone the repo again. Then checkout your branch and copy your code back in.
+
 ## Conventions
 
 ## Understanding our Github
@@ -45,3 +57,6 @@ Casper will clean out the issue on Github if your PR is accepted, so you normall
 3. Learn Python type notation. You have seen part of it in CMPUT 174.
 4. Learn the MVC pattern. We will go through this in a meeting.
 5. Learn how to use Streamlit. I have never used this one, so we are both learning lol.
+6. Please read the Design_Idea.md file.
+
+Note: I think we have gone through everything that Casper can teach. It's now your job to figure out everything that you don't understand lol. Per usual, ask me anything. I'll try my best to explain.
