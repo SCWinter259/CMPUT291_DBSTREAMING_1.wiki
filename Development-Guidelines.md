@@ -48,7 +48,35 @@ Note: In the rare case that you have messed up so badly (I doubt that it can eve
 
 ## Conventions
 
+In this project, we try to use type notation as much as we can. Here is an example of a function that takes in an `int`, a `string`, and returns a `string`:
+
+```py
+def foo(number: int, text: str) -> str:
+   # code down here
+```
+
+If the function may return different types in different cases, we import typing from Union. Below is an actual function in the program:
+
+```py
+import typing from Union
+
+def find_user(id: str, pwd: str) -> Union[Customer, Editor, None]:
+    '''
+    This function finds the user, given the id and password. It should be able to tell
+    if this is a customer or an editor, and return the appropriate object (Customer or Editor)
+    '''
+```
+
+As you can see, docstrings are also required.
+
 ## Understanding our Github
+
+We use the project tab and issues system to control our workflow. There are 5 labels for issues:
+- `basic functionality`: Those required by the project description
+- `bug`: Something isn't working
+- `documentation`: Improvements or additions to documentation
+- `enhancement`: New feature or request
+- `help wanted`: To ask for help
 
 ## For Reon
 
@@ -60,3 +88,6 @@ Note: In the rare case that you have messed up so badly (I doubt that it can eve
 6. Please read the Design_Idea.md file.
 
 Note: I think we have gone through everything that Casper can teach. It's now your job to figure out everything that you don't understand lol. Per usual, ask me anything. I'll try my best to explain.
+
+The sketch of the program flow:
+![355184290_1673985163022576_1269593632728895081_n](https://github.com/SCWinter259/CMPUT291_DBSTREAMING_1/assets/87864997/3b055337-9448-4444-a1bf-6d39c251f40e)
