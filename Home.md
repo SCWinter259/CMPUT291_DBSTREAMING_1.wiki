@@ -33,3 +33,4 @@ What is new in this version?
 | Name               | CCID     | Email                | Github      |
 |--------------------|----------|----------------------|-------------|
 | Casper Nguyen      | hoangtru | hoangtru@ualberta.ca | SCWinter259 |
+| Reon Nguyen        | ngoctha1 | ngoctha1@ualberta.ca | reonnguyen  |
