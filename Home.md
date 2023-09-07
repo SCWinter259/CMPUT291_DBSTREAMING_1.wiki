@@ -1,6 +1,6 @@
 ## About
 
-This project is the Mini-project 1 of CMPUT 291, University of Alberta, Winter 2022. In this project, we are building a model of a movie streaming service using Python and SQLite. The specifications can be found in the README file.
+This project is the Mini-project 1 of CMPUT 291, University of Alberta, Winter 2022. In this project, we are building a model of a movie streaming service using Python and SQLite. The specifications can be found in the Specification page.
 
 ### Old Version
 
