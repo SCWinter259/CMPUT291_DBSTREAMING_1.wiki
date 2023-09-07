@@ -1,5 +1,3 @@
-## Project Specifications
-
 ### Database Specification
 You are given the following relational schema
 - `moviePeople(pid, name, birthYear)`
